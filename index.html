@@ -2,35 +2,146 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-    <title>LifeItem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="LifeItem helps you organize household items, save important information, and remember when things matter.">
+    <title>LifeItem | Remember What Matters</title>
+    <style>
+        :root {
+            --teal: #0F766E;
+            --deep-teal: #115E59;
+            --background: #F8FAFC;
+            --text: #1E293B;
+            --secondary: #64748B;
+            --border: #E2E8F0;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+        header {
+            background: var(--deep-teal);
+            color: white;
+            padding: 48px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.6rem;
+        }
+        header p {
+            margin: 10px 0 0;
+            opacity: 0.9;
+            font-size: 1.1rem;
+        }
+        main {
+            max-width: 850px;
+            margin: 36px auto;
+            padding: 36px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 16px;
+        }
+        h2 {
+            color: var(--deep-teal);
+            font-size: 1.3rem;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p { margin: 12px 0; }
+        a {
+            color: var(--teal);
+            text-decoration: underline;
+        }
+        a:hover { color: var(--deep-teal); }
+        a:focus-visible {
+            outline: 3px solid var(--teal);
+            outline-offset: 3px;
+        }
+        .highlight {
+            background: #F0FDFA;
+            border-left: 4px solid var(--teal);
+            padding: 20px;
+            border-radius: 8px;
+            margin: 24px 0;
+        }
+        .highlight h2 { margin-top: 0; }
+        .links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+        .link-card {
+            display: block;
+            padding: 22px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            background: #F8FAFC;
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .link-card:hover {
+            background: #F0FDFA;
+            border-color: var(--teal);
+        }
+        .link-card h3 {
+            color: var(--deep-teal);
+            margin: 0 0 8px;
+            font-size: 1.1rem;
+        }
+        .link-card p {
+            color: var(--secondary);
+            margin: 0;
+            font-size: 0.95rem;
+        }
+        footer {
+            text-align: center;
+            padding: 24px 20px 40px;
+            color: var(--secondary);
+            font-size: 0.9rem;
+        }
+        footer a { margin: 0 8px; }
+        @media (max-width: 600px) {
+            header { padding: 36px 16px; }
+            header h1 { font-size: 2.1rem; }
+            main { margin: 16px; padding: 22px; }
+            h2 { font-size: 1.2rem; }
+        }
+    </style>
 </head>
 <body>
-    <h1>LifeItem</h1>
+    <header>
+        <h1>LifeItem</h1>
+        <p>Take a photo of anything.<br>Let LifeItem remind you when it matters.</p>
+    </header>
 
-    <p>
-        Take a photo of anything.
-        Let LifeItem remind you when it matters.
-    </p>
+    <main>
+        <h2>Remember the Things That Matter</h2>
+        <p>LifeItem is an iPhone app that helps you organize household items, save important information, and remember when something needs your attention.</p>
+        <p>From appliance information and warranties to receipts and everyday household items, LifeItem helps keep important details in one convenient place.</p>
 
-    <h2>Information</h2>
+        <div class="highlight">
+            <h2>Simple. Useful. Private.</h2>
+            <p>Capture a photo, review the information, and set a reminder when you need one.</p>
+            <p>LifeItem uses on-device text recognition and AI-assisted extraction on supported devices. Your saved information stays on your iPhone.</p>
+        </div>
 
-    <ul>
-        <li>
-            <a href="privacy.html">
-                Privacy Policy
-            </a>
-        </li>
-        <li>
-            <a href="mailto:lifeitemsupport@themurrays.dev">
-                Contact Support
-            </a>
-        </li>
-    </ul>
+        <h2>What Can LifeItem Do?</h2>
+        <ul>
+            <li>Save photographs of household items and documents.</li>
+            <li>Recognize text and suggest useful item information.</li>
+            <li>Manually enter information when a photo contains no text.</li>
+            <li>Organize items with names, categories, and notes.</li>
+            <li>Keep model numbers, serial numbers, and purchase dates.</li>
+            <li>Create one-time and recurring reminders.</li>
+            <li>Track completed reminders and review completion history.</li>
+        </ul>
 
-    <p>
-        Developed by Elizabeth Murray.
-    </p>
-</body>
-</html>
+        <h2>LifeItem Free and LifeItem Plus</h2>
+        <p><strong>LifeItem Free</strong> lets you save up to five items and use the app's core features.</p>
+        <p><strong>LifeItem Plus</strong> provides unlimited saved items, an always ad-free experience, and access to new Plus features as they are released.</p>
+        <p>LifeItem Plus is available through monthly, annual, or lifetime purchase options within
