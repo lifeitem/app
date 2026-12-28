@@ -22,6 +22,29 @@
             color: var(--text);
             line-height: 1.7;
         }
+        .top-nav {
+            background: #0B4F4A;
+            padding: 14px 24px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .top-nav a:hover {
+            text-decoration: underline;
+        }
+        .top-nav a:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 5px;
+            border-radius: 2px;
+        }
         header {
             background: var(--deep-teal);
             color: white;
@@ -71,77 +94,4 @@
         .highlight h2 { margin-top: 0; }
         .links {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin-top: 24px;
-        }
-        .link-card {
-            display: block;
-            padding: 22px;
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            background: #F8FAFC;
-            text-decoration: none;
-            transition: background 0.2s, border-color 0.2s;
-        }
-        .link-card:hover {
-            background: #F0FDFA;
-            border-color: var(--teal);
-        }
-        .link-card h3 {
-            color: var(--deep-teal);
-            margin: 0 0 8px;
-            font-size: 1.1rem;
-        }
-        .link-card p {
-            color: var(--secondary);
-            margin: 0;
-            font-size: 0.95rem;
-        }
-        footer {
-            text-align: center;
-            padding: 24px 20px 40px;
-            color: var(--secondary);
-            font-size: 0.9rem;
-        }
-        footer a { margin: 0 8px; }
-        @media (max-width: 600px) {
-            header { padding: 36px 16px; }
-            header h1 { font-size: 2.1rem; }
-            main { margin: 16px; padding: 22px; }
-            h2 { font-size: 1.2rem; }
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <h1>LifeItem</h1>
-        <p>Take a photo of anything.<br>Let LifeItem remind you when it matters.</p>
-    </header>
-
-    <main>
-        <h2>Remember the Things That Matter</h2>
-        <p>LifeItem is an iPhone app that helps you organize household items, save important information, and remember when something needs your attention.</p>
-        <p>From appliance information and warranties to receipts and everyday household items, LifeItem helps keep important details in one convenient place.</p>
-
-        <div class="highlight">
-            <h2>Simple. Useful. Private.</h2>
-            <p>Capture a photo, review the information, and set a reminder when you need one.</p>
-            <p>LifeItem uses on-device text recognition and AI-assisted extraction on supported devices. Your saved information stays on your iPhone.</p>
-        </div>
-
-        <h2>What Can LifeItem Do?</h2>
-        <ul>
-            <li>Save photographs of household items and documents.</li>
-            <li>Recognize text and suggest useful item information.</li>
-            <li>Manually enter information when a photo contains no text.</li>
-            <li>Organize items with names, categories, and notes.</li>
-            <li>Keep model numbers, serial numbers, and purchase dates.</li>
-            <li>Create one-time and recurring reminders.</li>
-            <li>Track completed reminders and review completion history.</li>
-        </ul>
-
-        <h2>LifeItem Free and LifeItem Plus</h2>
-        <p><strong>LifeItem Free</strong> lets you save up to five items and use the app's core features.</p>
-        <p><strong>LifeItem Plus</strong> provides unlimited saved items, an always ad-free experience, and access to new Plus features as they are released.</p>
-        <p>LifeItem Plus is available through monthly, annual, or lifetime purchase options within
+      
