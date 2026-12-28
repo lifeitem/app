@@ -2,11 +2,9 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1">
-    <meta name="description"
-          content="Privacy Policy for LifeItem, an iPhone app developed by Elizabeth Murray.">
-    <title>Privacy Policy | LifeItem</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="LifeItem helps you organize household items, save important information, and remember when things matter.">
+    <title>LifeItem | Remember What Matters</title>
     <style>
         :root {
             --teal: #0F766E;
@@ -16,30 +14,51 @@
             --secondary: #64748B;
             --border: #E2E8F0;
         }
-        * {
-            box-sizing: border-box;
-        }
+        * { box-sizing: border-box; }
         body {
             margin: 0;
-            font-family: -apple-system, BlinkMacSystemFont,
-                "Segoe UI", Roboto, sans-serif;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background: var(--background);
             color: var(--text);
             line-height: 1.7;
         }
+        .top-nav {
+            background: #0B4F4A;
+            padding: 14px 24px;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+        .top-nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .top-nav a:hover {
+            text-decoration: underline;
+        }
+        .top-nav a:focus-visible {
+            outline: 2px solid white;
+            outline-offset: 5px;
+            border-radius: 2px;
+        }
         header {
             background: var(--deep-teal);
             color: white;
-            padding: 36px 20px;
+            padding: 48px 20px;
             text-align: center;
         }
         header h1 {
             margin: 0;
-            font-size: 2.2rem;
+            font-size: 2.6rem;
         }
         header p {
-            margin: 8px 0 0;
+            margin: 10px 0 0;
             opacity: 0.9;
+            font-size: 1.1rem;
         }
         main {
             max-width: 850px;
@@ -52,52 +71,55 @@
         h2 {
             color: var(--deep-teal);
             font-size: 1.3rem;
-            margin-top: 36px;
+            margin-top: 32px;
             margin-bottom: 12px;
         }
-        h3 {
-            color: var(--teal);
-            font-size: 1.05rem;
-            margin-top: 22px;
-        }
-        p {
-            margin: 12px 0;
-        }
-        ul {
-            padding-left: 24px;
-        }
-        li {
-            margin-bottom: 6px;
-        }
+        p { margin: 12px 0; }
         a {
             color: var(--teal);
             text-decoration: underline;
         }
-        a:hover {
-            color: var(--deep-teal);
-        }
+        a:hover { color: var(--deep-teal); }
         a:focus-visible {
             outline: 3px solid var(--teal);
             outline-offset: 3px;
         }
-        .metadata {
-            color: var(--secondary);
-            font-size: 0.95rem;
-            padding-bottom: 20px;
-            border-bottom: 1px solid var(--border);
-        }
         .highlight {
             background: #F0FDFA;
             border-left: 4px solid var(--teal);
-            padding: 16px 20px;
+            padding: 20px;
             border-radius: 8px;
             margin: 24px 0;
         }
-        .contact {
-            background: #F0FDFA;
-            padding: 20px;
+        .highlight h2 { margin-top: 0; }
+        .links {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+        .link-card {
+            display: block;
+            padding: 22px;
+            border: 1px solid var(--border);
             border-radius: 12px;
-            margin-top: 16px;
+            background: #F8FAFC;
+            text-decoration: none;
+            transition: background 0.2s, border-color 0.2s;
+        }
+        .link-card:hover {
+            background: #F0FDFA;
+            border-color: var(--teal);
+        }
+        .link-card h3 {
+            color: var(--deep-teal);
+            margin: 0 0 8px;
+            font-size: 1.1rem;
+        }
+        .link-card p {
+            color: var(--secondary);
+            margin: 0;
+            font-size: 0.95rem;
         }
         footer {
             text-align: center;
@@ -105,326 +127,80 @@
             color: var(--secondary);
             font-size: 0.9rem;
         }
-        footer a {
-            margin: 0 8px;
-        }
+        footer a { margin: 0 8px; }
         @media (max-width: 600px) {
-            header {
-                padding: 28px 16px;
+            .top-nav {
+                justify-content: center;
+                gap: 20px;
+                padding: 12px 16px;
             }
-            header h1 {
-                font-size: 1.8rem;
-            }
-            main {
-                margin: 16px;
-                padding: 22px;
-            }
-            h2 {
-                font-size: 1.2rem;
-            }
+            header { padding: 36px 16px; }
+            header h1 { font-size: 2.1rem; }
+            main { margin: 16px; padding: 22px; }
+            h2 { font-size: 1.2rem; }
         }
     </style>
 </head>
 <body>
+    <nav class="top-nav" aria-label="Main navigation">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="mailto:lifeitemsupport@themurrays.dev">Contact Support</a>
+    </nav>
 
-<header>
-    <h1>LifeItem</h1>
-    <p>Privacy Policy</p>
-</header>
+    <header>
+        <h1>LifeItem</h1>
+        <p>Take a photo of anything.<br>Let LifeItem remind you when it matters.</p>
+    </header>
 
-<main>
+    <main>
+        <h2>Remember the Things That Matter</h2>
+        <p>LifeItem is an iPhone app that helps you organize household items, save important information, and remember when something needs your attention.</p>
+        <p>From appliance information and warranties to receipts and everyday household items, LifeItem helps keep important details in one convenient place.</p>
 
-    <div class="metadata">
-        <strong>Effective Date:</strong> December 28, 2026<br>
-        <strong>Developer:</strong> Elizabeth Murray<br>
-        <strong>Contact:</strong>
-        <a href="mailto:lifeitemsupport@themurrays.dev">
-            lifeitemsupport@themurrays.dev
-        </a>
-    </div>
+        <div class="highlight">
+            <h2>Simple. Useful. Private.</h2>
+            <p>Capture a photo, review the information, and set a reminder when you need one.</p>
+            <p>LifeItem uses on-device text recognition and AI-assisted extraction on supported devices. Your saved information stays on your iPhone.</p>
+        </div>
 
-    <div class="highlight">
-        <strong>Your information stays yours.</strong>
-        <p>
-            LifeItem is designed to keep your photographs, saved items, and reminders on your device. 
-            We do not collect your saved information, track your activity, or sell your personal data.
-        </p>
-    </div>
-
-    <section>
-        <h2>1. Introduction</h2>
-        <p>
-            LifeItem is an iPhone application developed by Elizabeth Murray that helps users organize household items, save important information, and receive reminders.
-        </p>
-        <p>
-            Your privacy is important to us. LifeItem is designed to keep your personal information on your device without requiring an account or transmitting your saved information to external servers.
-        </p>
-        <p>
-            This Privacy Policy explains how LifeItem handles information and protects your privacy.
-        </p>
-    </section>
-
-    <section>
-        <h2>2. Information You Provide</h2>
-        <p>
-            LifeItem allows you to save information about personal belongings, household products, appliances, receipts, warranties, and other items.
-        </p>
-        <p>This information may include:</p>
+        <h2>What Can LifeItem Do?</h2>
         <ul>
-            <li>Photographs captured with your camera or selected from your photo library</li>
-            <li>Item names and categories</li>
-            <li>Brand names and product sizes</li>
-            <li>Model and serial numbers</li>
-            <li>Purchase dates</li>
-            <li>Notes and descriptions</li>
-            <li>Reminder schedules</li>
-            <li>Completion history</li>
+            <li>Save photographs of household items and documents.</li>
+            <li>Recognize text and suggest useful item information.</li>
+            <li>Manually enter information when a photo contains no text.</li>
+            <li>Organize items with names, categories, and notes.</li>
+            <li>Keep model numbers, serial numbers, and purchase dates.</li>
+            <li>Create one-time and recurring reminders.</li>
+            <li>Track completed reminders and review completion history.</li>
         </ul>
-        <p>
-            <strong>
-                This information is stored locally on your device.
-            </strong>
-        </p>
-        <p>
-            LifeItem does not transmit this information to the developer or to external servers.
-        </p>
-    </section>
 
-    <section>
-        <h2>3. Camera and Photo Library Access</h2>
-        <p>
-            LifeItem uses your device's camera and photo library to help you capture and organize information.
-        </p>
-        <ul>
-            <li>
-                <strong>Camera:</strong>
-                Used to photograph items and documents.
-            </li>
-            <li>
-                <strong>Photo Library:</strong>
-                Used to select existing photographs.
-            </li>
-        </ul>
-        <p>
-            LifeItem accesses photographs only when you choose to capture or select them.
-        </p>
-        <p>
-            Photographs saved in LifeItem are stored locally within the application's data directly on your device.
-        </p>
-        <p>
-            LifeItem does not upload your photographs to external servers.
-        </p>
-    </section>
+        <h2>LifeItem Free and LifeItem Plus</h2>
+        <p><strong>LifeItem Free</strong> lets you save up to five items and use the app's core features.</p>
+        <p><strong>LifeItem Plus</strong> provides unlimited saved items, an always ad-free experience, and access to new Plus features as they are released.</p>
+        <p>LifeItem Plus is available through monthly, annual, or lifetime purchase options within the app.</p>
 
-    <section>
-        <h2>4. Text Recognition and Artificial Intelligence</h2>
-        <p>
-            LifeItem uses Apple's technologies to help identify information in photographs.
-        </p>
+        <h2>Information and Support</h2>
+        <p>Find information about LifeItem's privacy practices or contact us for assistance.</p>
 
-        <h3>Text Recognition</h3>
-        <p>
-            LifeItem uses Apple's Vision framework to recognize text in photographs.
-        </p>
-        <p>
-            Text recognition is performed on your device.
-        </p>
+        <div class="links">
+            <a class="link-card" href="privacy.html">
+                <h3>Privacy Policy</h3>
+                <p>Learn how LifeItem handles your photographs, saved information, and privacy.</p>
+            </a>
+            <a class="link-card" href="mailto:lifeitemsupport@themurrays.dev">
+                <h3>Contact Support</h3>
+                <p>Questions, feedback, or problems? Email LifeItem Support.</p>
+            </a>
+        </div>
+    </main>
 
-        <h3>AI-Assisted Information Extraction</h3>
+    <footer>
+        <p>LifeItem &copy; 2026 Elizabeth Murray</p>
+        <p>Take a photo of anything. Let LifeItem remind you when it matters.</p>
         <p>
-            On supported devices, LifeItem uses Apple's Foundation Models framework to help identify item names, brands, model numbers, serial numbers, and other relevant information.
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="mailto:lifeitemsupport@themurrays.dev">Contact Support</a>
         </p>
-        <p>
-            This analysis runs on your device.
-        </p>
-        <p>
-            LifeItem does not send your photographs or recognized text to external AI services.
-        </p>
-        <p>
-            AI-generated suggestions can be reviewed and updated before saving.
-        </p>
-    </section>
-
-    <section>
-        <h2>5. Data Storage</h2>
-        <p>
-            LifeItem uses Apple's SwiftData framework to store saved items and related information locally on your device.
-        </p>
-        <p>
-            LifeItem currently does not provide cloud synchronization or external account storage.
-        </p>
-        <p>
-            Your saved information is not stored on any external servers.
-        </p>
-        <p>
-            Because information is stored only locally, removing the application can permanently delete information saved within LifeItem.
-        </p>
-        <p>
-            We recommend keeping appropriate device backups for information you consider important.
-        </p>
-    </section>
-
-    <section>
-        <h2>6. Notifications and Reminders</h2>
-        <p>
-            LifeItem uses Apple's local notification system to deliver reminders you choose to create.
-        </p>
-        <p>
-            Reminder information is managed on your device.
-        </p>
-        <p>
-            LifeItem does not use an external notification service to deliver reminders.
-        </p>
-        <p>
-            You can manage notification permissions through your iPhone's Settings.
-        </p>
-    </section>
-
-    <section>
-        <h2>7. In-App Purchases and Subscriptions</h2>
-        <p>
-            LifeItem offers a free version and an optional paid upgrade called LifeItem Plus.
-        </p>
-        <p>
-            LifeItem Plus may be purchased through monthly or annual subscriptions or a one-time lifetime purchase.
-        </p>
-        <p>
-            All purchases are processed through Apple's App Store and StoreKit services.
-        </p>
-        <p>
-            LifeItem does not collect or store your payment card information.
-        </p>
-        <p>
-            Apple manages payment processing, billing, and subscription transactions according to its own privacy practices.
-        </p>
-        <p>
-            For information about Apple's privacy practices, visit <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer"> Apple's Privacy Policy </a>.
-        </p>
-    </section>
-
-    <section>
-        <h2>8. Analytics, Advertising, and Tracking</h2>
-        <p>LifeItem does not:</p>
-        <ul>
-            <li>Display third-party advertisements</li>
-            <li>Use advertising tracking technologies</li>
-            <li>Collect analytics about your activity</li>
-            <li>Integrate third-party analytics services</li>
-            <li>Sell your personal information</li>
-            <li>Share your saved information with advertisers or data brokers</li>
-        </ul>
-        <p>
-            LifeItem does not use third-party advertising or analytics SDKs.
-        </p>
-    </section>
-        <h2>9. Data Sharing</h2>
-        <p>
-            LifeItem does not transmit your saved items, photographs, notes, or reminder information to the developer.
-        </p>
-        <p>
-            LifeItem does not sell or share this information with third parties.
-        </p>
-        <p>If you choose to copy or share information using your device's sharing features, the information you select may be transferred to the application or recipient you choose.</p>
-        <p>Such sharing is initiated and controlled by you.</p>
-    </section>
-    <section>
-        <h2>10. Data Retention and Deletion</h2>
-        <p>Your saved information remains on your device until you delete it.</p>
-        <p>You can delete individual items directly within LifeItem.</p>
-        <p>Deleting an item removes its associated information from LifeItem's local storage, including its saved photograph and reminder information.</p>
-        <p>
-        Deleting an item from LifeItem does not delete the original photograph from your iPhone's Photos library.
-        </p>
-        <p>
-        You may also remove LifeItem and its locally stored data by deleting the application from your device.
-        </p>
-        <p>
-        Information retained in device backups may remain until those backups are deleted or expire according to your backup settings.
-        </p>
-        <p>
-        Because LifeItem does not maintain an external database of your saved items, the developer cannot remotely access, delete, or restore that information.
-        </p>
-    </section>
-    <section>
-        <h2>11. Children's Privacy</h2>
-        <p>
-        LifeItem is a general-purpose organization and reminder application.
-        </p>
-        <p>
-        LifeItem does not knowingly collect personal information from adults or children.
-        </p>
-        <p>
-        The application does not contain advertising, behavioral tracking, or social networking features.
-        </p>
-    </section>
-    <section>
-        <h2>12. Data Security</h2>
-        <p>
-        LifeItem uses Apple's iOS application storage and security mechanisms to help protect locally stored information.
-        </p>
-        <p>
-        LifeItem does not transmit your saved information to developer-operated or third-party servers.
-        </p>
-        <p>
-        We recommend protecting your device with a passcode, Face ID, or Touch ID and keeping iOS updated.
-        </p>
-        <p>
-        No electronic storage system can guarantee absolute security.
-        </p>
-    </section>
-    <section>
-        <h2>13. Future Changes</h2>
-        <p>
-        LifeItem may introduce additional features in future versions, including optional iCloud synchronization.
-        </p>
-        <p>
-        <strong>
-        iCloud synchronization is not currently available.
-        </strong>
-        </p>
-        <p>
-        If future features materially change how information is stored, processed, or shared, this Privacy Policy will be updated before those changes are introduced.
-        </p>
-        <p>
-        Any applicable App Store privacy disclosures will also be updated.
-        </p>
-    </section>
-    <section>
-        <h2>14. Changes to This Privacy Policy</h2>
-        <p>
-        We may update this Privacy Policy to reflect changes to LifeItem, applicable laws, or privacy practices.
-        </p>
-        <p>
-        When changes are made, the updated policy will be published with a revised effective date.
-        </p>
-        <p>
-        Continued use of LifeItem after changes become effective is subject to the updated policy, to the extent permitted by applicable law.
-        </p>
-    </section>
-    <section>
-        <h2>15. Contact Information</h2>
-        <p>
-        If you have questions about this Privacy Policy or LifeItem's privacy practices, please contact:
-        </p>
-        <div class="contact">
-        <strong>Elizabeth Murray</strong><br>
-        Developer of LifeItem<br><br>
-        <strong>Email:</strong><br>
-        <a href="mailto:lifeitemsupport@themurrays.dev">
-        lifeitemsupport@themurrays.dev
-        </a>
-        </div>
-    </section>
-</main>
-<footer>
-    <p>LifeItem &copy; 2026 Elizabeth Murray</p>
-    <p>Take a photo of anything. Let LifeItem remind you when it matters.</p>
-    <p>
-    <a href="index.html">Home</a>
-    <a href="mailto:lifeitemsupport@themurrays.dev">
-    Contact Support
-    </a>
-    </p>
-</footer>
+    </footer>
 </body>
 </html>
